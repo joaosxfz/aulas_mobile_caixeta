@@ -6,13 +6,11 @@ const aparelhos = [
 ];
 
 const android = aparelhos.filter((a) => a.so === 'Android');
-console.log('Android:', android);
- 
 const nomes = aparelhos.map((a) => a.modelo);
-console.log('Modelos:', nomes);
- 
 const comInfravermelho = aparelhos.find((a) => a.sensores.includes('infravermelho'));
-console.log('Com infravermelho:', comInfravermelho);
- 
 const baratos = aparelhos.filter((a) => a.preco < 2000);
+
+console.log('Android:', android);
+console.log('Modelos:', nomes);
+console.log('Com infravermelho:', comInfravermelho);
 console.log('Abaixo de R$ 2.000:', baratos);
