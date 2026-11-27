@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sensores</title>
+</head>
+
+<body>
+    <button id="btn">Listar sensores</button>
+    <ul id="lista"></ul>
+
+    <script>
+        const sensores = ['acelerômetro', 'giroscópio', 'NFC', 'impressão digital'];
+        const btn = document.getElementById('btn');
+        const lista = document.getElementById('lista');
+
+        btn.addEventListener('click', () => {
+            lista.innerHTML = '';
+            sensores.forEach((s) => {
+                const li = document.createElement('li');
+                li.textContent = s;
+                lista.appendChild(li);
+            });
+        });
+    </script>
+</body>
+
+</html>
